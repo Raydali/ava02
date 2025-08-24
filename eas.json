@@ -1,0 +1,9 @@
+{
+  "cli": { "version": ">= 11.0.0", "appVersionSource": "remote" },
+  "build": {
+    "preview-apk": {
+      "android": { "buildType": "apk" },
+      "distribution": "internal"
+    }
+  }
+}
